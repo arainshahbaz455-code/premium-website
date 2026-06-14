@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | FREELANCE.IO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <nav class="nav-container">
+            <a href="index.html" class="logo">FREELANCE.IO</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="contact.html" class="btn btn-primary" style="padding: 0.5rem 1.25rem;">Hire Me</a></li>
+            </ul>
+            <button class="hamburger">☰</button>
+        </nav>
+    </header>
+
+    <main class="container">
+        
+        <section class="section-header fade-up-init">
+            <span style="color: var(--primary); font-weight: 600; font-size: 0.9rem; text-transform: uppercase;">My Projects</span>
+            <h2>Agency-Grade Case Studies</h2>
+            <p>Browse some of my custom design and front-end development projects completed for startups and organizations globally.</p>
+        </section>
+
+        <!-- PORTFOLIO GRID -->
+        <section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 3rem;">
+            
+            <!-- Project 1 -->
+            <article class="glass-card fade-up-init stagger-1" style="padding: 1.5rem; display: flex; flex-direction: column; gap: 1.5rem;">
+                <div class="img-hover-container" style="border-radius: 8px;">
+                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=800&q=80" alt="Real Estate Website" style="width: 100%; height: 240px; object-fit: cover; display: block;">
+                </div>
+                <div>
+                    <span style="font-size: 0.8rem; color: var(--secondary); font-weight: 600; text-transform: uppercase;">Real Estate Platform</span>
+                    <h3 style="margin: 0.5rem 0; font-size: 1.4rem;">Apex Residences</h3>
+                    <p style="font-size: 0.95rem; margin-bottom: 1.5rem;">A modern system built to explore luxury properties with fast filtering options and embedded spatial maps.</p>
+                    <a href="contact.html" style="font-size: 0.9rem; color: var(--text-primary); font-weight: 500; display: inline-flex; align-items: center; gap: 4px;">Learn More &rarr;</a>
+                </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="glass-card fade-up-init stagger-2" style="padding: 1.5rem; display: flex; flex-direction: column; gap: 1.5rem;">
+                <div class="img-hover-container" style="border-radius: 8px;">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="SaaS Dashboard" style="width: 100%; height: 240px; object-fit: cover; display: block;">
+                </div>
+                <div>
+                    <span style="font-size: 0.8rem; color: var(--primary); font-weight: 600; text-transform: uppercase;">SaaS Dashboard</span>
+                    <h3 style="margin: 0.5rem 0; font-size: 1.4rem;">FlowMetrics Inc.</h3>
+                    <p style="font-size: 0.95rem; margin-bottom: 1.5rem;">An interface tracking real-time cloud data, analytics APIs, and processing systems with interactive charts.</p>
+                    <a href="contact.html" style="font-size: 0.9rem; color: var(--text-primary); font-weight: 500; display: inline-flex; align-items: center; gap: 4px;">Learn More &rarr;</a>
+                </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="glass-card fade-up-init stagger-3" style="padding: 1.5rem; display: flex; flex-direction: column; gap: 1.5rem;">
+                <div class="img-hover-container" style="border-radius: 8px;">
+                    <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=800&q=80" alt="Portfolio Design" style="width: 100%; height: 240px; object-fit: cover; display: block;">
+                </div>
+                <div>
+                    <span style="font-size: 0.8rem; color: var(--secondary); font-weight: 600; text-transform: uppercase;">Product Strategy</span>
+                    <h3 style="margin: 0.5rem 0; font-size: 1.4rem;">Atelier Creative Studio</h3>
+                    <p style="font-size: 0.95rem; margin-bottom: 1.5rem;">A clean, layout-driven visual portfolio designed to communicate identity and client work without visual noise.</p>
+                    <a href="contact.html" style="font-size: 0.9rem; color: var(--text-primary); font-weight: 500; display: inline-flex; align-items: center; gap: 4px;">Learn More &rarr;</a>
+                </div>
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-info">
+                <span class="logo">FREELANCE.IO</span>
+                <p>Creating high-converting, agency-level websites designed to build trust and scale modern business results.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="mailto:hello@freelance.io">hello@freelance.io</a></li>
+                    <li><a href="tel:+1234567890">+1 (234) 567-890</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 FREELANCE.IO. All rights reserved.</p>
+            <p>Built with precision</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
